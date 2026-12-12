@@ -1,6 +1,17 @@
 {
   "updates": [
     {
+      "version": "0.2.0",
+      "date": "2026-12-12",
+      "items": [
+        { "kind": "new", "title": "Salman JR Edition", "text": "A fork of Roamies by Ken Kai (AGPL-3.0), rebranded and tuned for Salman." },
+        { "kind": "new", "title": "Meet JR", "text": "The default look is JR, a teal-green globe of light that ripples as it speaks." },
+        { "kind": "new", "title": "Bangla first", "text": "I reply in Bangla by default now, and mirror your language if you switch." },
+        { "kind": "improved", "title": "Gemini first", "text": "Setup offers Gemini first; Claude, ChatGPT and local models are still there." },
+        { "kind": "removed", "title": "No auto-update yet", "text": "This build does not update itself. New versions come from the Releases page." }
+      ]
+    },
+    {
       "version": "0.1.60",
       "date": "2026-12-11",
       "items": [
@@ -497,13 +508,6 @@
       "items": [
         { "kind": "improved", "title": "Replies start sooner", "text": "I cut the wait before Roamies starts talking, and gave each voice more variety." },
         { "kind": "improved", "title": "Photo cards fit", "text": "Photo cards now size themselves to the picture." }
-      ]
-    },
-    {
-      "version": "0.1.22",
-      "date": "2026-11-08",
-      "items": [
-        { "kind": "fixed", "title": "Stop really stops", "text": "After you hit Stop, leftover tool labels no longer hang around." }
       ]
     }
   ]
