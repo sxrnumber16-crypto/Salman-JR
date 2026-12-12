@@ -44,6 +44,11 @@ jobs:
     runs-on: ${{ matrix.os }}
     continue-on-error: ${{ matrix.beta == true }}
     timeout-minutes: 60
+    # The secrets context is not available in step `if:` conditions, so presence
+    # flags are computed here (job env may read secrets) and steps test these.
+    env:
+      APPLE_CERT_PRESENT: ${{ env.APPLE_CERT_PRESENT == 'true' }}
+      APPLE_ID_PRESENT: ${{ env.APPLE_ID_PRESENT == 'true' }}
     defaults:
       run:
         shell: bash
@@ -90,7 +95,7 @@ jobs:
 
       # Developer ID certificate into a throwaway keychain (removed at the end of the job).
       - name: Import Apple signing certificate
-        if: runner.os == 'macOS' && secrets.APPLE_CERTIFICATE != ''
+        if: runner.os == 'macOS' && env.APPLE_CERT_PRESENT == 'true'
         env:
           APPLE_CERTIFICATE: ${{ secrets.APPLE_CERTIFICATE }}
           APPLE_CERTIFICATE_PASSWORD: ${{ secrets.APPLE_CERTIFICATE_PASSWORD }}
@@ -196,7 +201,7 @@ jobs:
 
       # Tauri notarizes the app inside; the DMG around it is a download of its own that macOS checks too.
       - name: Notarize the DMG
-        if: runner.os == 'macOS' && secrets.APPLE_ID != ''
+        if: runner.os == 'macOS' && env.APPLE_ID_PRESENT == 'true'
         env:
           APPLE_ID: ${{ secrets.APPLE_ID }}
           APPLE_PASSWORD: ${{ secrets.APPLE_PASSWORD }}
@@ -207,7 +212,7 @@ jobs:
           xcrun stapler staple "$DMG"
 
       - name: Check the signature and notarization
-        if: runner.os == 'macOS' && secrets.APPLE_CERTIFICATE != ''
+        if: runner.os == 'macOS' && env.APPLE_CERT_PRESENT == 'true'
         run: |
           APP=$(ls -d src-tauri/target/${{ matrix.target }}/release/bundle/macos/*.app | head -1)
           codesign --verify --deep --strict --verbose=2 "$APP"
@@ -231,7 +236,7 @@ jobs:
           [ $ok -eq 1 ]
 
       - name: Remove the signing keychain
-        if: always() && runner.os == 'macOS' && secrets.APPLE_CERTIFICATE != ''
+        if: always() && runner.os == 'macOS' && env.APPLE_CERT_PRESENT == 'true'
         run: security delete-keychain "$RUNNER_TEMP/build.keychain-db" || true
 
       - name: Attach to a draft release
