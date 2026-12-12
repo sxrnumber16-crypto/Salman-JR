@@ -154,7 +154,11 @@ jobs:
           APPLE_ID: ${{ secrets.APPLE_ID }}
           APPLE_PASSWORD: ${{ secrets.APPLE_PASSWORD }}
           APPLE_TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
-        run: ./build.sh release --target ${{ matrix.target }}
+        run: |
+          # Empty Apple secrets arrive as empty env vars, which Tauri reads as "notarize with a blank
+          # team" and fails. Unset them so a secretless build stays unsigned instead.
+          if [ -z "$APPLE_ID" ]; then unset APPLE_ID APPLE_PASSWORD APPLE_TEAM_ID APPLE_SIGNING_IDENTITY; fi
+          ./build.sh release --target ${{ matrix.target }}
 
       # CI only runs the debug build; this installs the real installer the way users do (silently, per user) and checks
       # every part landed, the helpers start from where they were installed, and the app starts its sidecar.
@@ -194,6 +198,8 @@ jobs:
           $alive = -not $run.HasExited
           if ($alive) { taskkill /PID $run.Id /T /F | Out-Null }
           if (-not ($started -and $alive)) {
+            Get-ChildItem $logs -ErrorAction SilentlyContinue | Format-Table Name, Length | Out-String | Write-Host
+            Get-Content (Join-Path $logs 'sidekick.log') -ErrorAction SilentlyContinue | Select-Object -Last 40
             Get-Content (Join-Path $env:USERPROFILE 'SalmanJR/Data/logs/sidekick.log') -ErrorAction SilentlyContinue | Select-Object -Last 40
             throw "The installed Salman JR didn't start its sidecar (started: $started, still running: $alive)"
           }
