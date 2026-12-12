@@ -26,7 +26,7 @@ for (const t of [mac, win, linux]) assert.ok(!/Behavior \(|, Voice \(/.test(t), 
 assert.match(win, /Model \(.*Ollama and LM Studio, each with Connect or Disconnect.*Another server with Add server.*Its models can see images/);
 for (const t of [mac, win, linux]) {
   assert.match(t, /Save Diagnostics/);
-  assert.match(t, /github\.com\/sxrnumber16-crypto\/Roamies/, 'this fork is the download source');
+  assert.match(t, /github\.com\/sxrnumber16-crypto\/Salman-JR/, 'the Salman-JR repo is the download source');
   assert.match(t, /original Roamies by Ken Kai: github\.com\/KenKaiii\/Roamies/, 'the original keeps its credit');
   assert.ok(!/\$\{|undefined/.test(t), 'every part is filled in');
 }
