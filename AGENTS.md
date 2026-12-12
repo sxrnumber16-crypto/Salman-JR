@@ -35,10 +35,12 @@ cd .. && ./build.sh dev                 # web files + sidecar + debug `cargo bui
 
 There is no linter configured yet.
 
-Releases: push a `v*` tag (or run `.github/workflows/release.yml` by hand). It builds a signed, notarized
-macOS DMG (Apple silicon and Intel), an unsigned Windows installer and the Linux beta (AppImage, .deb, .rpm, built on
-Ubuntu 24.04 because ONNX Runtime needs glibc 2.38) into a draft GitHub release. The Linux leg may fail without
-stopping the release; `latest.json` lists Linux only when its AppImage is there.
+Releases (Salman JR Edition fork): push a `v*` tag (or run `.github/workflows/release.yml` by hand). This fork has
+no Apple or Tauri signing secrets, so it builds an unsigned macOS DMG (Apple silicon and Intel; signing and
+notarization steps run only when the Apple secrets exist), an unsigned Windows installer and the Linux beta
+(AppImage, .deb, .rpm, built on Ubuntu 24.04 because ONNX Runtime needs glibc 2.38) into a draft GitHub release.
+The Linux leg may fail without stopping the release. There is no auto-update in v1 (`createUpdaterArtifacts` is
+off and `plugins.updater` is removed): users install new versions from the Releases page.
 
 ## Rules
 
@@ -47,10 +49,10 @@ stopping the release; `latest.json` lists Linux only when its AppImage is there.
   (by bundle id in `hands/main.swift`, by program name in `hands-win/src/logic.rs`, by program or window class in
   `hands-linux/roamies-hands`).
   Add a test case with every rule change.
-- In-app updates read `latest.json` from the newest published release, signed with the key in the
-  `TAURI_SIGNING_PRIVATE_KEY` secret. Keep `plugins.updater.pubkey` in `tauri.conf.json` matching it.
-  When GitHub's release links fail, the updater falls back to the copy on the `updates` branch, which
-  `.github/workflows/update-feed.yml` writes whenever a release is published; downloads go through the API.
+- Salman JR v1 has no in-app updates: this fork holds no `TAURI_SIGNING_PRIVATE_KEY` secret and
+  `tauri.conf.json` carries no `plugins.updater` block, so the app reports auto-update as off and points at
+  the Releases page. Restoring updates needs a fork-owned signing keypair, `plugins.updater.pubkey` set to
+  its public half, `createUpdaterArtifacts` back on, and the release manifest job restored.
 
 - CI lives in `.github/workflows/ci.yml` and must stay green.
 - Never commit with `--no-verify`.

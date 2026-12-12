@@ -1,36 +1,35 @@
 <p align="center">
-  <img src="showcase/tauri/src-tauri/icons/128x128@2x.png" width="128" alt="Roamies icon">
+  <img src="showcase/tauri/src-tauri/icons/128x128@2x.png" width="128" alt="Salman JR icon">
 </p>
 
 <p align="center">
-  <img src="docs/art/hero.gif" alt="Roamies: JARVIS, a glowing globe of LED dots, ripples as it says &quot;At your service.&quot; beside a mouse cursor, while Roamie, Anime Girl, Sarah and Adrian wave and hop on either side">
+  <strong>Salman JR — a little AI buddy that lives on your screen and keeps you on track.</strong>
 </p>
 
 <p align="center">
-  <strong>A little buddy that lives on your screen and keeps you on track.</strong>
-</p>
-
-<p align="center">
-  <a href="https://github.com/KenKaiii/Roamies/releases/latest"><img src="https://img.shields.io/github/v/release/KenKaiii/Roamies?style=for-the-badge&label=Download&color=78ffe2" alt="Roamies desktop release"></a>
-  <a href="https://github.com/KenKaiii/Roamies/stargazers"><img src="https://img.shields.io/github/stars/KenKaiii/Roamies?style=for-the-badge&label=Stars&color=yellow" alt="Star Roamies on GitHub"></a>
-  <a href="https://github.com/KenKaiii/Roamies/releases"><img src="https://img.shields.io/github/downloads/KenKaiii/Roamies/total?style=for-the-badge&label=App%20downloads&color=2ecc71" alt="Desktop app downloads"></a>
+  <a href="https://github.com/sxrnumber16-crypto/Salman-JR/releases/latest"><img src="https://img.shields.io/github/v/release/sxrnumber16-crypto/Salman-JR?style=for-the-badge&label=Download&color=2ee6a8" alt="Salman JR desktop release"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-AGPL--3.0-blue.svg?style=for-the-badge" alt="AGPL-3.0 License"></a>
-  <a href="https://youtube.com/@kenkaidoesai"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"></a>
-  <a href="https://www.skool.com/kenkai"><img src="https://img.shields.io/badge/Skool-Raid%2B-78ffe2?style=for-the-badge" alt="Raid+ on Skool"></a>
-  <a href="https://www.kenkais.com"><img src="https://img.shields.io/badge/Website-kenkais.com-78ffe2?style=for-the-badge" alt="kenkais.com"></a>
 </p>
 
-Roamies is a little AI buddy that lives on your desktop. It stays by your cursor, talks back in its own
-voice, keeps track of what you said you'd do and nudges you when it's due.
+**Salman JR Edition** is Salman's fork of [Roamies](https://github.com/KenKaiii/Roamies) by Ken Kai
+(AGPL-3.0; the original is credited throughout, and this fork shares its source under the same license).
+It is a little AI buddy that lives on your desktop: it stays by your cursor, talks back in its own voice,
+keeps track of what you said you'd do and nudges you when it's due.
 
-> [!TIP]
-> **Want to build your own apps with AI?**
-> - **Raid+:** land your first paying client in 90 days or your money back, plus private tools you won't find anywhere else: [skool.com/kenkai](https://www.skool.com/kenkai)
-> - **Want it built for you?** [work.kenkais.com](https://work.kenkais.com/)
+What this edition changes:
 
-> ⭐ **If Roamies keeps you on track, give it a star.** It's the main way other people find it.
+- **JR, the default character:** a teal-green globe of light that ripples as it speaks.
+- **Bangla first:** replies come in Bangla (Bengali script) by default, warm and brief; speak or write
+  another language and it mirrors you. The get-to-know-you chat opens in Bangla too.
+- **Gemini first:** setup offers Gemini at the top (your own Google AI Studio key); Claude, ChatGPT,
+  other API keys and local models are all still there.
+- **Its own identity:** Salman JR name and icon, data in `~/SalmanJR`, downloads from
+  [Salman JR Releases](https://github.com/sxrnumber16-crypto/Salman-JR/releases).
+- **No auto-update in v1:** this build has no update-signing key, so the app does not update itself.
+  New versions are installed from the Releases page. The Windows installer is not code-signed, so
+  SmartScreen warns the first time (More info → Run anyway).
 
-## Why Roamies
+## Why Salman JR
 
 - **Talk, don't type.** Hold ⌃⌥ (Ctrl+Alt on Windows and Linux), say it, let go. On macOS and Windows, circle something with the cursor while you talk and it sees what you mean.
 - **Or type.** Tap ⌥⌘ (Ctrl+Shift on Windows and Linux) and a small text field opens beside your cursor. Type, press Enter.
@@ -40,9 +39,9 @@ voice, keeps track of what you said you'd do and nudges you when it's due.
 - **It does the clicking.** Opens apps, sites and files, and clicks or types in other apps for you (on Linux this needs the hands helper, which is Hyprland only for now).
 - **Your subscriptions.** Sign in with Claude or ChatGPT, or use an API key (Gemini, Grok, Kimi Code and more).
 
-| Pick your Roamie | What you get                                            |
+| Pick your look | What you get                                            |
 | ---------------- | ------------------------------------------------------- |
-| **JARVIS**       | **A glowing sphere of light that ripples as it speaks** |
+| **JR** (default) | **A teal-green sphere of light that ripples as it speaks** |
 | Roamie           | The original: a tiny glowing pixel creature             |
 | GlayOS           | A pixel robot head with one glowing eye                 |
 | Ultren           | A pixel chrome robot with glowing eyes                  |
@@ -53,24 +52,24 @@ voice, keeps track of what you said you'd do and nudges you when it's due.
 
 <sub>Each one has its own name, voice and animations, in three sizes: Default, Small, or Cursor, a pixel pointer that rides along with your mouse.</sub>
 
-<sub>Some looks are fan tributes to characters from films and games. Roamies is a free project, not affiliated with or endorsed by Marvel, Disney or Valve, and all trademarks belong to their owners. If you hold the rights to one and want it removed, email [ken@kenkais.com](mailto:ken@kenkais.com).</sub>
+<sub>Some looks are fan tributes to characters from films and games. Salman JR is a free project, not affiliated with or endorsed by Marvel, Disney or Valve, and all trademarks belong to their owners.</sub>
 
-## JARVIS shows you how
+## JR shows you how
 
 <p align="center">
-  <img src="docs/art/jarvis-shows-you-how.gif" alt="Asked &quot;How do I export this as an MP4?&quot;, JARVIS turns into its reticle cursor, rings the Format menu, then MP4, then the Export button in a video editor, waiting for each click while a caption reads each step">
+  <img src="docs/art/jarvis-shows-you-how.gif" alt="Asked &quot;How do I export this as an MP4?&quot;, JR turns into its reticle cursor, rings the Format menu, then MP4, then the Export button in a video editor, waiting for each click while a caption reads each step">
 </p>
 
-Ask how to do something in any app. JARVIS turns into its cursor, rings the exact button on your real screen,
+Ask how to do something in any app. JR turns into its cursor, rings the exact button on your real screen,
 says the step out loud and waits for your click before showing the next one.
 
-## JARVIS explains anything
+## JR explains anything
 
 <p align="center">
-  <img src="docs/art/jarvis-explains.gif" alt="Asked how black holes work while reading Wikipedia, JARVIS draws an answer card tied to the page, a turning 3D black hole with its glowing disk, underlines the key sentence and adds a discovery timeline">
+  <img src="docs/art/jarvis-explains.gif" alt="Asked how black holes work while reading Wikipedia, JR draws an answer card tied to the page, a turning 3D black hole with its glowing disk, underlines the key sentence and adds a discovery timeline">
 </p>
 
-Ask about whatever you're looking at. JARVIS sketches the answer right beside it while it talks: cards, graphs,
+Ask about whatever you're looking at. JR sketches the answer right beside it while it talks: cards, graphs,
 timelines, photos, molecules and turning 3D models, all in its own glowing ink. Ask it to change any part, or
 clear it all in one go. It also picks the picture that fits the question by itself: flow diagrams, tables, bar
 charts, maps, worked maths, geometry figures, photos with their parts named, 3D models whose parts move, and
@@ -78,12 +77,12 @@ quizzes you answer with a click.
 
 ## Also included
 
-- **The Roamies panel:** click the menu bar or tray icon (on Linux, **Open Panel** in its menu) for what it's doing, what it remembers, and every setting.
+- **The Salman JR panel:** click the menu bar or tray icon (on Linux, **Open Panel** in its menu) for what it's doing, what it remembers, and every setting.
 - **Safe by default:** file edits, commands and app control stay off until you turn them on, and risky steps always ask.
 - **Shows its work:** every tool plays its own animation, so you can see what it's doing.
 - **Where keys live:** your Fish Audio or Gemini voice key stays in the macOS Keychain (encrypted with Windows DPAPI on Windows, in your desktop's keyring on Linux). AI sign-ins are stored in `~/.gg/auth.json`, shared with GG Coder.
 - **Out of the way:** no Dock or taskbar button, a shortcut shows or hides it (see the table), Esc stops a reply.
-- **Updates itself:** updates are signature-checked before they install, then it restarts itself. The Windows installer isn't code-signed yet, so SmartScreen warns the first time. On Linux only the AppImage updates itself.
+- **No auto-update in v1:** this build has no update-signing key, so new versions are installed from the [Releases page](https://github.com/sxrnumber16-crypto/Salman-JR/releases). The Windows installer isn't code-signed, so SmartScreen warns the first time.
 - **Quick setup:** permissions, sign-in and a short chat so it gets to know you.
 - **Scheduled jobs:** ask for work at set times ("every weekday at 8, sum up the tech news") and a background agent does it then; see them on the panel's Abilities page, under Routines.
 - **Skills:** install any skill by asking, with a GitHub repo or folder link, a skills.sh page or just its name (it asks first). Or say "remember how to do this" and it keeps the how-to; after a long task that worked it can learn one itself (Learn skills on the General page). They're on the Abilities page, under Skills.
@@ -102,17 +101,17 @@ quizzes you answer with a click.
 | Show or hide           | ⌃⌥S                        | Ctrl+Shift+S                | Ctrl+Alt+S, or a key you bind\*    |
 | Talk shortcut          | Hold ⌃⌥                    | Hold Ctrl+Alt               | Hold Ctrl+Alt, or a key you bind\* |
 | Type shortcut          | Tap ⌥⌘                     | Tap Ctrl+Shift              | Tap Ctrl+Shift, or a key you bind\* |
-| Updates itself         | Yes                        | Yes                         | AppImage only                      |
+| Updates itself         | No (install from Releases) | No (install from Releases)  | No (install from Releases)         |
 
-<sub>\* On Wayland (the default on Ubuntu, Fedora and KDE), apps can't grab keys, so you bind Roamies' commands to keys
+<sub>\* On Wayland (the default on Ubuntu, Fedora and KDE), apps can't grab keys, so you bind Salman JR's commands to keys
 in your desktop's keyboard settings. [Linux (beta)](#linux-beta) shows how.</sub>
 
 <sub>Before macOS 26, talking uses Apple's older speech recognizer, which needs Siri or Dictation turned on.</sub>
 
-<sub>On Windows, Roamies reads other apps through UI Automation and finds words on screen with Windows' own text
+<sub>On Windows, Salman JR reads other apps through UI Automation and finds words on screen with Windows' own text
 recognition (it needs a Windows language with text recognition, which most have). It can't type or click in apps
 running as administrator, and it borrows your cursor for real clicks, keys and scrolling, giving it back when it's done.
-Windows also leaves Roamies out of every screen capture, so it won't show in your screenshots or screen shares.</sub>
+Windows also leaves Salman JR out of every screen capture, so it won't show in your screenshots or screen shares.</sub>
 
 <sub>Spoken replies are billed to your own Fish Audio or Google AI Studio account; the panel shows what each voice model costs. Voice on
 Windows and Linux uses [NVIDIA Parakeet TDT 0.6B v3](https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3)
@@ -122,24 +121,23 @@ Windows and Linux uses [NVIDIA Parakeet TDT 0.6B v3](https://huggingface.co/nvid
 
 ## Get started
 
-1. Install Roamies from the **Assets** list on the release page. The *Source code* downloads there are the code,
+1. Install Salman JR from the **Assets** list on [Salman JR release page](https://github.com/sxrnumber16-crypto/Salman-JR/releases/latest). The *Source code* downloads there are the code,
    not the app, and won't run on their own.
 
-   **macOS (Apple silicon or Intel):** [Download the latest release](https://github.com/KenKaiii/Roamies/releases/latest) and open the `.dmg` for your Mac (`aarch64` for Apple silicon, `x64` for Intel). Requires macOS 13.5 or later.
+   **macOS (Apple silicon or Intel):** [Download the latest release](https://github.com/sxrnumber16-crypto/Salman-JR/releases/latest) and open the `.dmg` for your Mac (`aarch64` for Apple silicon, `x64` for Intel). Requires macOS 13.5 or later.
 
-   **Windows:** [Download the latest release](https://github.com/KenKaiii/Roamies/releases/latest) and run `Roamies_<version>_x64-setup.exe` (the only file you need; the `.sig`, `.AppImage`, `.deb` and `.rpm` files
+   **Windows:** [Download the latest release](https://github.com/sxrnumber16-crypto/Salman-JR/releases/latest) and run the `*-setup.exe` file (the only file you need; the `.AppImage`, `.deb` and `.rpm` files
    aren't for Windows). Requires Windows 10 or later. It isn't code-signed yet, so Windows shows a SmartScreen warning the first time: click **More info**, then **Run anyway**.
 
-   **Linux (beta, x86_64):** [Download the latest release](https://github.com/KenKaiii/Roamies/releases/latest) and pick one:
-   the `.deb` (Ubuntu, Debian, Mint, Pop!_OS: `sudo apt install ./Roamies_*_amd64.deb`), the `.rpm` (Fedora,
-   openSUSE: `sudo dnf install ./Roamies-*.x86_64.rpm`), or the `.AppImage` (any distro: `chmod +x` it and run it; only
-   the AppImage updates itself). Needs glibc 2.38 or later: Ubuntu 24.04, Fedora 39, Debian 13 or newer. See
+   **Linux (beta, x86_64):** [Download the latest release](https://github.com/sxrnumber16-crypto/Salman-JR/releases/latest) and pick one:
+   the `.deb` (Ubuntu, Debian, Mint, Pop!_OS: `sudo apt install ./*_amd64.deb`), the `.rpm` (Fedora,
+   openSUSE: `sudo dnf install ./*.x86_64.rpm`), or the `.AppImage` (any distro: `chmod +x` it and run it). Needs glibc 2.38 or later: Ubuntu 24.04, Fedora 39, Debian 13 or newer. See
    [Linux (beta)](#linux-beta) for what works and how to set up shortcuts.
 
    **Development:** With Rust, Node.js 22+, the [Tauri prerequisites](https://v2.tauri.app/start/prerequisites/) and, on macOS, the Xcode Command Line Tools installed:
 
    ```bash
-   git clone https://github.com/KenKaiii/Roamies.git
+   git clone https://github.com/sxrnumber16-crypto/Salman-JR.git
    cd Roamies/showcase/tauri
    (cd sidecar && npm ci && npm test)
    ./build.sh dev        # debug build
@@ -149,19 +147,19 @@ Windows and Linux uses [NVIDIA Parakeet TDT 0.6B v3](https://huggingface.co/nvid
    On Windows, run these in **Git Bash** (it comes with [Git for Windows](https://git-scm.com/download/win)), not PowerShell or
    Command Prompt: `build.sh` is a Bash script, and Windows PowerShell 5 doesn't accept `&&`.
 
-2. Open the app, follow the setup guide, pick your Roamie, and hold ⌃⌥ (Ctrl+Alt on Windows and Linux) to say hi.
+2. Open the app, follow the setup guide (Gemini is offered first), pick your look (JR by default), and hold ⌃⌥ (Ctrl+Alt on Windows and Linux) to say hi.
 
-<sub>The first time you sign in with Claude, Roamies downloads Claude Code (about 140 MB). On Windows and Linux, the voice model (about 670 MB) downloads once at setup.</sub>
+<sub>The first time you sign in with Claude, Salman JR downloads Claude Code (about 140 MB). On Windows and Linux, the voice model (about 670 MB) downloads once at setup.</sub>
 
 ## Local models
 
-Roamies can run on a model on your own computer or server instead of a cloud provider: Ollama, LM Studio, or any
+Salman JR can run on a model on your own computer or server instead of a cloud provider: Ollama, LM Studio, or any
 OpenAI-compatible server (llama.cpp, vLLM, oMLX and others). Connect them on the panel's **Model** page.
 
-**What a model needs to work with Roamies.** Only models that pass the first two show up in the model list:
+**What a model needs to work with Salman JR.** Only models that pass the first two show up in the model list:
 
-- **It sees images.** Roamies looks at your screen through screenshots.
-- **It calls tools.** Everything Roamies does, from clicking to drawing on screen, is a tool call.
+- **It sees images.** Salman JR looks at your screen through screenshots.
+- **It calls tools.** Everything Salman JR does, from clicking to drawing on screen, is a tool call.
 - **It points precisely.** To show you a button or click it, the model has to say where it is on a screenshot,
   to within a few pixels. This is called GUI grounding, and it's where small models fall down: they read the screen
   fine but point next to the thing, or at the wrong one.
@@ -178,21 +176,21 @@ ScreenSpot-Pro results (a grounding test on real app screenshots) put them at ab
 
 Smaller models (4B and under) can chat about your screen but often point at the wrong place. Qwen3.5 and Qwen3.6
 models also work. Models made only for grounding (Holo2, MolmoPoint and the like) point better, but they
-can't hold a conversation or call tools, so they don't suit Roamies.
+can't hold a conversation or call tools, so they don't suit Salman JR.
 
-<sub>Qwen3-VL and Qwen3.5 give positions on a 0 to 1000 grid instead of in pixels. Roamies knows this from the model's
+<sub>Qwen3-VL and Qwen3.5 give positions on a 0 to 1000 grid instead of in pixels. Salman JR knows this from the model's
 name and converts. A fine-tune with a different name may point in the wrong place.</sub>
 
 **Ollama:** install it from [ollama.com](https://ollama.com), run `ollama pull qwen3-vl:8b` (or `qwen3-vl:30b`), and
 press **Connect** next to Ollama. Give it enough context: in Ollama's settings set **Context length** to 32k or more,
-or start it with `OLLAMA_CONTEXT_LENGTH=32768`. Roamies warns you if it's too small.
+or start it with `OLLAMA_CONTEXT_LENGTH=32768`. Salman JR warns you if it's too small.
 
 **LM Studio:** install it from [lmstudio.ai](https://lmstudio.ai), download a vision model (Qwen3-VL 8B or larger),
 turn on its server (**Developer → Start Server**, or `lms server start`), load the model with **Context Length** set to
 32k or more, and press **Connect** next to LM Studio.
 
 **Any other server:** press **Add server** next to *Another server*, then give it a name, its address (for example
-`http://127.0.0.1:8080/v1`; Roamies adds `/v1` if you leave it off), and its API key if it needs one. Most servers
+`http://127.0.0.1:8080/v1`; Salman JR adds `/v1` if you leave it off), and its API key if it needs one. Most servers
 don't say whether a model can see images, so turn on **Its models can see images** when yours can (llama.cpp
 says so itself). The server has to answer before it's saved. Start it with tool calling, vision and enough context on:
 
@@ -201,16 +199,16 @@ says so itself). The server has to answer before it's saved. Start it with tool 
 
 <sub>With a model on your computer, your messages and screenshots stay on it. A server on another machine gets them
 over your network, so use `https://` or a network you trust. A server's key is saved with your other sign-ins in
-`~/.gg/auth.json` (shared with GG Coder), not in Roamies' settings file.</sub>
+`~/.gg/auth.json` (shared with GG Coder), not in Salman JR's settings file.</sub>
 
 ## Linux (beta)
 
-Roamies on Linux is a beta: it runs on GNOME, KDE Plasma and other desktops, on Wayland or X11, but it's been tested
+Salman JR on Linux is a beta: it runs on GNOME, KDE Plasma and other desktops, on Wayland or X11, but it's been tested
 far less than on macOS and Windows. Bug reports with your distro, desktop and session (`echo $XDG_SESSION_TYPE`) help.
 
-**What works:** the Roamie on screen, the panel, typed and spoken questions (speech runs on your computer), spoken
+**What works:** JR on screen, the panel, typed and spoken questions (speech runs on your computer), spoken
 replies, memory and reminders, whole-screen screenshots and pointing at things on them, cards and diagrams, files and
-commands, Open at Login, and in-app updates for the AppImage (a `.deb` or `.rpm` copy opens the download page instead).
+commands, and Open at Login. (No in-app updates in this fork; install new versions from the Releases page.)
 With the bundled hands helper on Hyprland, it also reads windows, clicks and types in other apps, and asks about an area.
 The helper needs Hyprland, AT-SPI, `ydotool`, `wtype`, `wl-clipboard`, ImageMagick, `grim` and `slurp`;
 [`src-tauri/hands-linux/README.md`](showcase/tauri/src-tauri/hands-linux/README.md) lists them.
@@ -225,7 +223,7 @@ The helper needs Hyprland, AT-SPI, `ydotool`, `wtype`, `wl-clipboard`, ImageMagi
   | Command            | What it does                                        |
   | ------------------ | --------------------------------------------------- |
   | `roamies --talk`   | Start listening; press again (or pause) to send     |
-  | `roamies --summon` | Show or hide the Roamie                             |
+  | `roamies --summon` | Show or hide JR                                     |
   | `roamies --ask`    | Ask by typing                                       |
   | `roamies --list`   | Show your list                                      |
   | `roamies --panel`  | Open the panel                                      |
@@ -243,47 +241,47 @@ On X11 sessions the shortcuts work as on Windows (hold Ctrl+Alt to talk, Ctrl+Al
 
 - **No tray icon on GNOME:** GNOME hides tray icons unless the
   [AppIndicator extension](https://extensions.gnome.org/extension/615/appindicator-support/) is on (Ubuntu has it on
-  already). Without it, open Roamies again from your apps (or run `roamies --panel`) to get the panel.
-- **The overlay draws black or not at all (often NVIDIA):** start Roamies with `WEBKIT_DISABLE_DMABUF_RENDERER=1`.
-- **"Couldn't save the key" for Fish Audio:** Roamies keeps it in your keyring with `secret-tool`. Install it
+  already). Without it, open Salman JR again from your apps (or run `roamies --panel`) to get the panel.
+- **The overlay draws black or not at all (often NVIDIA):** start Salman JR with `WEBKIT_DISABLE_DMABUF_RENDERER=1`.
+- **"Couldn't save the key" for Fish Audio:** Salman JR keeps it in your keyring with `secret-tool`. Install it
   (`libsecret-tools` on Debian and Ubuntu, `libsecret` on Fedora and Arch) and make sure a keyring (GNOME Keyring,
   KWallet or KeePassXC) is running.
-- **It can't hear you:** check the input device picked in your sound settings; Roamies uses the default microphone.
-- **With fractional scaling** the Roamie may look a little soft, and pointing a little off.
+- **It can't hear you:** check the input device picked in your sound settings; Salman JR uses the default microphone.
+- **With fractional scaling** JR may look a little soft, and pointing a little off.
 
 ## Privacy
 
-Roamies has no analytics, and nothing is collected by the developer. Your messages, and screenshots when you ask
+Salman JR has no analytics, and nothing is collected by the developer. Your messages, and screenshots when you ask
 about the screen, go to the AI provider you pick. [PRIVACY.md](PRIVACY.md) lists what's sent where.
 
 ## Uninstall
 
 **macOS:**
 
-1. Turn off **Open at login** (panel > Behavior), then quit Roamies from the menu bar.
-2. Drag Roamies from Applications to the Trash.
-3. Delete the `~/Roamies` folder (your settings, memory, chats, skills and what agents made), and `~/.gg/sidekick`
+1. Turn off **Open at login** (panel > Behavior), then quit Salman JR from the menu bar.
+2. Drag Salman JR from Applications to the Trash.
+3. Delete the `~/SalmanJR` folder (your settings, memory, chats, skills and what agents made), and `~/.gg/sidekick`
    and `~/.gg/sidekick.json` if they're there from an older version. Keep `~/.gg/auth.json` if you use GG Coder.
 4. Open Keychain Access, search for "Roamies" and delete the Fish Audio and Gemini voice keys.
 
 **Windows:**
 
-1. Turn off **Open at login** (panel > Behavior), then uninstall Roamies from Settings > Apps.
-2. Delete the `%USERPROFILE%\Roamies` folder, and `%USERPROFILE%\.gg\sidekick` and `%USERPROFILE%\.gg\sidekick.json` if
+1. Turn off **Open at login** (panel > Behavior), then uninstall Salman JR from Settings > Apps.
+2. Delete the `%USERPROFILE%\SalmanJR` folder, and `%USERPROFILE%\.gg\sidekick` and `%USERPROFILE%\.gg\sidekick.json` if
    they're there from an older version. Keep `auth.json` if you use GG Coder.
-3. Delete the voice model folder, `%LOCALAPPDATA%\Roamies\models`.
+3. Delete the voice model folder, `%LOCALAPPDATA%\SalmanJR\models`.
 
 **Linux:**
 
-1. Turn off **Open at login** (panel > Behavior), then quit Roamies from its tray menu (or the panel's About page).
+1. Turn off **Open at login** (panel > Behavior), then quit Salman JR from its tray menu (or the panel's About page).
 2. Remove the package (`sudo apt remove roamies` or `sudo dnf remove roamies`), or delete the AppImage.
-3. Delete the `~/Roamies` folder (the voice model is in `~/Roamies/Data/models`), and `~/.gg/sidekick` and
+3. Delete the `~/SalmanJR` folder (the voice model is in `~/SalmanJR/Data/models`), and `~/.gg/sidekick` and
    `~/.gg/sidekick.json` if they're there from an older version. Keep `~/.gg/auth.json` if you use GG Coder.
 4. Delete the Fish Audio key: `secret-tool clear service com.kenkai.roamies account fish-audio`.
 
 ## Build with the framework
 
-Every Roamie's brain is a [gg-framework](https://github.com/KenKaiii/gg-framework) agent running in a Node
+Every look's brain is a [gg-framework](https://github.com/KenKaiii/gg-framework) agent running in a Node
 sidecar. Want to build your own? Install just what you need.
 
 - [**@kenkaiiii/gg-ai**](https://github.com/KenKaiii/gg-framework/blob/main/packages/gg-ai/README.md): Connect to AI providers and stream responses.
@@ -296,28 +294,12 @@ For your own agent, start here:
 npm install @kenkaiiii/gg-ai @kenkaiiii/gg-agent
 ```
 
-The package links above cover setup and usage. Roamies is licensed under [AGPL-3.0](LICENSE): you can build
-on it, and if you distribute your changes or run them as a network service, you share their source under
-the same license.
+The package links above cover setup and usage. Salman JR is a fork of [Roamies](https://github.com/KenKaiii/Roamies)
+by Ken Kai and is licensed under [AGPL-3.0](LICENSE): you can build on it, and if you distribute your
+changes or run them as a network service, you share their source under the same license.
 
 ## Contributing
 
-Bug reports, ideas and pull requests are welcome. [Open an issue](https://github.com/KenKaiii/Roamies/issues)
+Bug reports, ideas and pull requests for Salman JR are welcome. [Open an issue](https://github.com/sxrnumber16-crypto/Salman-JR/issues)
 to get started, read [CONTRIBUTING.md](CONTRIBUTING.md) before a pull request, and report security problems as described in [SECURITY.md](SECURITY.md).
 
-## Learn with me
-
-Want to make money with AI? **[Raid+](https://www.skool.com/kenkai)**: land your first paying client in 90 days or your money back, plus private tools you won't find anywhere else.
-
-Want it built for you? **[work.kenkais.com](https://work.kenkais.com/)**
-
-## Star history
-
-<a href="https://star-history.com/#KenKaiii/Roamies&Date">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=KenKaiii/Roamies&amp;type=Date&amp;theme=dark">
-    <img alt="Roamies star history chart" src="https://api.star-history.com/svg?repos=KenKaiii/Roamies&amp;type=Date">
-  </picture>
-</a>
-
-<p align="center">If Roamies is useful to you, ⭐ star the repo so more people find it.</p>
