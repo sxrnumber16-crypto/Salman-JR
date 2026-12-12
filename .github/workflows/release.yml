@@ -47,8 +47,8 @@ jobs:
     # The secrets context is not available in step `if:` conditions, so presence
     # flags are computed here (job env may read secrets) and steps test these.
     env:
-      APPLE_CERT_PRESENT: ${{ env.APPLE_CERT_PRESENT == 'true' }}
-      APPLE_ID_PRESENT: ${{ env.APPLE_ID_PRESENT == 'true' }}
+      APPLE_CERT_PRESENT: ${{ secrets.APPLE_CERTIFICATE != '' }}
+      APPLE_ID_PRESENT: ${{ secrets.APPLE_ID != '' }}
     defaults:
       run:
         shell: bash
