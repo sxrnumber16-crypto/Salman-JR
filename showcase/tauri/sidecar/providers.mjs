@@ -49,5 +49,5 @@ export const keyKinds = (meta) => (meta.apiKeyVariants?.length > 1
 
 /** One card per kind of API key; `on(id)`: a key of that kind is saved. `id` is what apiKeyLogin takes. */
 export const keyCards = (authProviders, on) =>
-  authProviders.filter((p) => p.methods?.includes('apikey'))
+  [...authProviders].sort((a, b) => (a.value === 'gemini' ? -1 : b.value === 'gemini' ? 1 : 0)).filter((p) => p.methods?.includes('apikey'))
     .flatMap((p) => keyKinds(p).map(([id, name, billing]) => ({ id, name, billing, connected: !!on(id), link: KEY_LINKS[id] ?? null })));
