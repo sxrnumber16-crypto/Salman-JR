@@ -25,14 +25,17 @@
     create(env) {
       const { clamp, rand } = Roamie;
       const S = (n) => Roamie.sfx?.play(n);
-      const PAL = o.pal, L = PAL.length - 1;
+      let PAL = o.pal; const L = PAL.length - 1;
+      // JR (the 'jarvis' look) glows teal-green in Salman JR Edition; every other look keeps the kit palette.
+      const PAL_JR = [[4, 18, 14], [10, 80, 58], [24, 170, 120], [46, 230, 168], [215, 255, 240]];
+      const usePal = () => { PAL = look === 'jarvis' && o.pal.length === PAL_JR.length ? PAL_JR : o.pal; GAP = PAL[0].map((c) => (c * 0.7) | 0); };
       const { n: PN, t: PT } = PATTERNS[o.pattern ?? 'bayer4'], PM = PN - 1;
       // The dither pattern is pinned to the screen, or to the body while it follows the cursor (tox, toy: its cell),
       // so the shading doesn't crawl across it as it moves.
       let tox = 0, toy = 0;
       const th = (gx, gy) => PT[((gy - toy) & PM) * PN + ((gx - tox) & PM)];
       const K = o.matrix ? 4 : 1;
-      const GAP = PAL[0].map((c) => (c * 0.7) | 0);
+      let GAP = PAL[0].map((c) => (c * 0.7) | 0);
       const SCAN = o.scan ?? 1;
       const m = new Roamie.Mover(env, { speed: o.speed ?? 95, accel: 2.4 });
       const face = new Roamie.Face();
@@ -47,12 +50,14 @@
       // Size: 'default', 'small' (half the body) or 'cursor' (a pixel arrow pointer). Text keeps its size either way.
       let form = (typeof location !== 'undefined' && new URLSearchParams(location.search).get('form')) || 'default', lastEnv = null;
       let userForm = form;
-      // Look: 'classic' (the goo blob, and the arrow at cursor size), 'jarvis' (roamies/jarvis.js: a globe of
+      // Look: 'classic' (the goo blob, and the arrow at cursor size), 'jarvis' (JR in Salman JR Edition;
+      // roamies/jarvis.js: a globe of
       // points with a lit heart, and a HUD reticle at cursor size) or a character from roamies/people.js
       // ('anime', 'sarah', 'adrian', 'rita', 'ultren', 'glayos'). Moves, sizes and everything else are shared.
       const drawn = (l) => (l === 'jarvis' ? Roamie.jarvis : Roamie.people?.[l]);
       const pickLook = (l) => (drawn(l) ? l : 'classic');
       let look = pickLook(typeof location !== 'undefined' ? new URLSearchParams(location.search).get('look') : null);
+      usePal();
       const jst = { spin: 0, dt: 0.016 };
       // Each hand springs to its pose in the body's own space (o: its offset from the body), so it moves with the body
       // however fast that goes, and only eases between poses. x, y: where that puts it now.
@@ -591,7 +596,7 @@
         ghost: () => !!plug?.ghost?.(),
         morph,
         get look() { return look; },
-        setLook(l) { look = pickLook(l); jst.spin = 0; jst.tail = null; },
+        setLook(l) { look = pickLook(l); usePal(); jst.spin = 0; jst.tail = null; },
         resize(env) {
           lastEnv = env;
           const S = Roamie.unit(env);
