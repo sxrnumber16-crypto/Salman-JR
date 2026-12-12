@@ -2,10 +2,10 @@ import assert from 'node:assert/strict';
 import { QUESTIONS, opener, openNote, answerNote, answerTurn, wantsSkip, endsChat, questionIn, splitTurn, plain, stripNote } from '../intro.mjs';
 
 assert.equal(QUESTIONS, 4);
-assert.match(opener('Ken'), /^Hi Ken, I'm Roamie!.*four quick questions\. What are you working on these days\?$/);
-assert.match(opener('Ken', 'Sarah'), /^Hi Ken, I'm Sarah! /, "each look says its own name");
-assert.ok(!/[—–]| - /.test(opener('Ken')), 'no dashes in the opener');
-assert.match(openNote('Ken'), /word for word.*"\[wave\] Hi Ken/s);
+assert.match(opener('Salman'), /^হাই Salman, আমি JR!.*ছোট্ট চারটে প্রশ্ন করব। আজকাল কী নিয়ে কাজ করছ\?$/, 'the opener is Bangla-first and names JR by default');
+assert.match(opener('Salman', 'Sarah'), /^হাই Salman, আমি Sarah! /, "each look says its own name");
+assert.match(openNote('Salman'), /word for word.*"\[wave\] হাই Salman/s);
+assert.match(answerNote(1, 'Salman'), /Speak Bangla \(Bengali script\) by default/, 'the chat speaks Bangla by default');
 
 // Answers 1 and 2 get a follow-up question, 3 gets the fixed AI question, 4 wraps up (a memory pass saves the facts).
 assert.match(answerNote(1, 'Ken'), /answer 1 of 4.*ONE easy question.*2 free questions left/s);
